@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('corvo-theme') || 'dark';
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) {}
+        })();
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../../Css/Style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Интеграции 1С — Корво Неро</title>
+</head>
+<body class="subpage-body">
+
+    <header class="subpage-header">
+        <div class="subpage-container subpage-header-inner">
+            <a href="../index.html" class="subpage-back">
+                <i class="fa-solid fa-arrow-left"></i>
+                <span>На главную</span>
+            </a>
+            <a href="../index.html" class="subpage-brand">
+                <img src="../../img/logo.png" alt="Корво Неро" class="logo-img" />
+                <span class="logo-text">КОРВО НЕРО</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="subpage-hero">
+            <div class="subpage-container">
+                <span class="section-kicker">Услуги · Интеграции</span>
+                <h1 class="subpage-title">Интеграции 1С — обмен с сайтом, банками и маркетплейсами</h1>
+                <p class="subpage-lead">Настройка обмена с сайтом, банками, маркетплейсами, ЕГАИС и другими внешними системами. Автоматизация обмена данными без участия человека.</p>
+                <div class="subpage-actions">
+                    <a href="../index.html#contacts" class="btn btn-primary btn-lg px-4 rounded-pill">Оставить заявку</a>
+                    <a href="../index.html#services" class="btn btn-outline-secondary btn-lg px-4 rounded-pill">Все услуги</a>
+                </div>
+                <div class="subpage-tags">
+                    <span class="subpage-tag"><i class="fa-solid fa-globe"></i> Сайт и маркетплейсы</span>
+                    <span class="subpage-tag"><i class="fa-solid fa-building-columns"></i> Банки</span>
+                    <span class="subpage-tag"><i class="fa-solid fa-right-left"></i> Обмены</span>
+                    <span class="subpage-tag"><i class="fa-solid fa-shield-halved"></i> ЕГАИС и ЧЗ</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="subpage-content">
+            <div class="subpage-container">
+                <div class="detail-grid">
+                    <article class="detail-card">
+                        <div class="detail-card-head">
+                            <span class="detail-card-icon"><i class="fa-solid fa-diagram-project"></i></span>
+                            <h2>С чем интегрируем</h2>
+                        </div>
+                        <ul class="detail-list">
+                            <li><i class="fa-solid fa-check"></i><span>Интернет-магазины и сайты на разных CMS</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Маркетплейсы: Ozon, Wildberries, Яндекс Маркет</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Банки и платёжные сервисы</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>ЕГАИС, Честный знак и другие госсистемы</span></li>
+                        </ul>
+                    </article>
+
+                    <article class="detail-card">
+                        <div class="detail-card-head">
+                            <span class="detail-card-icon"><i class="fa-solid fa-cart-shopping"></i></span>
+                            <h2>Сайт и маркетплейсы</h2>
+                        </div>
+                        <ul class="detail-list">
+                            <li><i class="fa-solid fa-check"></i><span>Настраиваем обмен товарами, ценами и остатками</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Автоматически передаём заказы и статусы</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Синхронизируем остатки и цены по расписанию</span></li>
+                        </ul>
+                    </article>
+
+                    <article class="detail-card">
+                        <div class="detail-card-head">
+                            <span class="detail-card-icon"><i class="fa-solid fa-building-columns"></i></span>
+                            <h2>Банки и ЕГАИС</h2>
+                        </div>
+                        <ul class="detail-list">
+                            <li><i class="fa-solid fa-check"></i><span>Подключаем банковские выписки и платёжные поручения</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Настраиваем обмен с ЕГАИС</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Проверяем корректность загрузки и выгрузки данных</span></li>
+                        </ul>
+                    </article>
+
+                    <article class="detail-card">
+                        <div class="detail-card-head">
+                            <span class="detail-card-icon"><i class="fa-solid fa-arrows-rotate"></i></span>
+                            <h2>Автоматизация обмена</h2>
+                        </div>
+                        <ul class="detail-list">
+                            <li><i class="fa-solid fa-check"></i><span>Настраиваем обмен без участия человека</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Добавляем логирование и уведомления об ошибках</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Сопровождаем после запуска и дорабатываем</span></li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="subpage-cta">
+                    <div class="subpage-cta-text">
+                        <span class="section-kicker">Нужна помощь?</span>
+                        <h3>Настроим интеграцию 1С с вашими сервисами</h3>
+                        <p>Расскажите, с чем нужно связать 1С — предложим решение и оценим сроки.</p>
+                    </div>
+                    <a href="../index.html#contacts" class="btn btn-primary rounded-pill px-4">Обсудить задачу <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer py-4">
+        <div class="container text-center text-white-50">
+            © 2024 Корво Неро. Центр автоматизации 1С.
+        </div>
+    </footer>
+</body>
+</html>

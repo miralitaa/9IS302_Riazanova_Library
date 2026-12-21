@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../Css/Style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Главная страница</title>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg">
+                <a href="/" class="navbar-brand d-flex align-items-center gap-2 order-1">
+                    <img src="../img/logo.png" alt="Логотип Корво Неро" class="logo-img" />
+                    <span class="logo-text">КОРВО НЕРО</span>
+                </a>
+
+                <div class="collapse navbar-collapse order-3 order-lg-2" id="navbarNav">
+                    <ul class="navbar-nav mx-lg-auto my-2 my-lg-0 nav-gradient">
+                        <li class="nav-item"><a class="nav-link" href="#activities">Главная</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#why">О нас</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacts">Контакты</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#prices">Цены</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#blog">Блог</a></li>
+                    </ul>
+                    <div class="nav-auth d-flex flex-column flex-lg-row gap-2 align-items-stretch align-items-lg-center">
+                        <a href="Login.html" class="btn btn-nav-login">Личный кабинет</a>
+                        <a href="Register.html" class="btn btn-nav-register">Регистрация</a>
+                    </div>
+                </div>
+
+                <button class="btn-theme-toggle order-2 order-lg-3" id="themeToggle" type="button" aria-label="Переключить тему" title="Светлая / тёмная версия">
+                    <i class="fa-solid fa-sun" id="themeIcon"></i>
+                </button>
+
+                <button class="navbar-toggler order-2 order-lg-4" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Открыть меню">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-stars" aria-hidden="true">
+            <span class="star s1"></span><span class="star s2"></span><span class="star s3"></span>
+            <span class="star s4"></span><span class="star s5"></span><span class="star s6"></span>
+            <span class="star s7"></span><span class="star s8"></span><span class="star s9"></span>
+            <span class="star s10"></span><span class="star s11"></span><span class="star s12"></span>
+            <span class="star s13"></span><span class="star s14"></span><span class="star s15"></span>
+            <span class="star s16"></span><span class="star s17"></span><span class="star s18"></span>
+            <span class="star s19"></span><span class="star s20"></span><span class="star s21"></span>
+            <span class="star s22"></span><span class="star s23"></span><span class="star s24"></span>
+        </div>
+
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-6">
+                    <span class="hero-badge">Центр автоматизации 1С</span>
+                    <h1 class="hero-title">Одно место, чтобы организовать, автоматизировать и развивать бизнес</h1>
+                    <p class="hero-desc">Для компаний, которым нужны порядок в учёте, продуктивное сопровождение 1С, интеграции и поддержка без хаоса.</p>
+                    <div class="hero-actions">
+                        <a href="#contacts" class="btn btn-primary btn-lg px-4 rounded-pill me-3">Оставить заявку</a>
+                        <a href="#services" class="btn btn-outline-secondary btn-lg px-4 rounded-pill">Наши услуги</a>
+                    </div>
+                    <div class="hero-stats mt-5">
+                        <div class="hero-stat">
+                            <span class="stat-num">12+</span>
+                            <span class="stat-label">лет опыта с 1С</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="stat-num">300+</span>
+                            <span class="stat-label">проектов внедрения</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="stat-num">24/7</span>
+                            <span class="stat-label">техподдержка</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-visual">
+                        <div class="brand-visual">
+                            <div class="brand-ring ring-1"></div>
+                            <div class="brand-ring ring-2"></div>
+                            <div class="brand-ring ring-3"></div>
+                            <img src="../img/logo.png" alt="Корво Неро" class="brand-logo" />
+                            <a href="uslugi/ServiceProgrammer.html" class="brand-tag tag-1">Программист 1С</a>
+                            <a href="uslugi/ServiceSupport.html" class="brand-tag tag-2">Сопровождение 1С</a>
+                            <a href="uslugi/ServiceDev.html" class="brand-tag tag-3">Доработка 1С</a>
+                            <a href="uslugi/ServiceIntegration.html" class="brand-tag tag-4">Интеграции 1С</a>
+                            <a href="uslugi/ServiceMarking.html" class="brand-tag tag-5">Маркировка и Честный знак</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-wave" aria-hidden="true">
+            <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+                <path d="M0,160 C180,260 380,300 620,260 C860,220 1080,100 1440,160 L1440,320 L0,320 Z" fill="#eef0ff"/>
+            </svg>
+        </div>
+    </section>
+
+    <section class="about-activities-section" id="about-activities">
+        <span class="deco deco-circle-left" aria-hidden="true"></span>
+        <span class="deco deco-ring-right" aria-hidden="true"></span>
+        <span class="deco deco-dots" aria-hidden="true"></span>
+        <span class="deco deco-diamond-right" aria-hidden="true"></span>
+        <span class="deco deco-ring-bottom" aria-hidden="true"></span>
+
+        <span class="deco deco-tri-md"     style="top:6%; right:10%;" aria-hidden="true"></span>
+        <span class="deco deco-tri-sm"     style="top:38%; left:6%;" aria-hidden="true"></span>
+        <span class="deco deco-plus-md"    style="top:22%; left:42%;" aria-hidden="true"></span>
+        <span class="deco deco-plus-sm"    style="bottom:22%; right:24%;" aria-hidden="true"></span>
+        <span class="deco deco-ring-sm"    style="top:52%; left:52%;" aria-hidden="true"></span>
+        <span class="deco deco-ring-xs"    style="top:14%; right:38%;" aria-hidden="true"></span>
+        <span class="deco deco-dot-sm"     style="top:70%; left:8%;" aria-hidden="true"></span>
+        <span class="deco deco-dot-xs"     style="top:82%; right:14%;" aria-hidden="true"></span>
+        <span class="deco deco-square-sm"  style="top:46%; right:6%;" aria-hidden="true"></span>
+        <span class="deco deco-diamond-sm" style="bottom:8%; left:44%;" aria-hidden="true"></span>
+        <span class="deco deco-arc-md"     style="top:34%; right:30%;" aria-hidden="true"></span>
+
+        <div class="container">
+            <div class="about-header text-center">
+                <span class="section-kicker">О центре</span>
+                <h2 class="section-heading">О центре автоматизации «Корво Неро»</h2>
+                <p class="section-subhead">Мы — центр автоматизации, который оказывает услуги по внедрению, сопровождению, разработке и автоматизации бизнес-процессов на базе решений 1С.</p>
+            </div>
+
+            <div class="row g-4 about-cards-row">
+                <div class="col-md-4">
+                    <div class="about-card h-100">
+                        <h3>Поможем разобраться</h3>
+                        <p>Мы поможем Вам разобраться в работе с программой 1С, обновить ее, выполнить интеграции любой сложности и настроить торговое оборудование.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="about-card h-100">
+                        <h3>Безболезненный переход</h3>
+                        <p>Мы гарантируем безболезненный переход между программами 1С, ускорим и оптимизируем работу вашей системы.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="about-card h-100">
+                        <h3>Проекты и поддержка</h3>
+                        <p>Кроме того, мы разработаем индивидуальные проекты и обеспечим вас технической поддержкой на всех этапах сотрудничества.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="clients-block">
+                <div class="about-divider">
+                    <span>Нам доверяют компании из разных сфер</span>
+                </div>
+                <div class="clients-row">
+                    <span class="client-chip">Розница</span>
+                    <span class="client-chip">Оптовая торговля</span>
+                    <span class="client-chip">Производство</span>
+                    <span class="client-chip">Услуги</span>
+                    <span class="client-chip">Логистика</span>
+                </div>
+            </div>
+
+            <div id="activities" class="activities-header text-center">
+                <span class="section-kicker">Виды деятельности</span>
+                <h2 class="section-heading">Решаем задачи любой сложности</h2>
+                <p class="section-subhead">Автоматизация бизнес-процессов, внедрение и сопровождение 1С, помощь с «Честным знаком» и торговым оборудованием.</p>
+            </div>
+
+            <div class="row g-4 activities-row">
+                <div class="col-md-4">
+                    <div class="feature-card h-100">
+                        <h3>Автоматизация процессов</h3>
+                        <p>Повышаем эффективность компании и убираем ручной труд в ключевых процессах.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card h-100">
+                        <h3>Внедрение и настройка 1С</h3>
+                        <p>Подберём конфигурацию, настроим обмены, роли и права доступа.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card h-100">
+                        <h3>Честный знак и оборудование</h3>
+                        <p>Поможем с маркировкой, ЕГАИС и настройкой торгового оборудования.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-wave-bottom" aria-hidden="true">
+            <svg viewBox="0 0 1440 160" preserveAspectRatio="none">
+                <path d="M0,80 C320,140 640,20 960,80 C1180,120 1340,90 1440,60 L1440,160 L0,160 Z" fill="#f6f7fc"/>
+            </svg>
+        </div>
+    </section>
+
+    <section id="why" class="split-section">
+        <div class="crow crow-left" aria-hidden="true">
+            <svg viewBox="0 0 300 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M222 18 C244 16 268 20 290 28 C268 34 250 42 236 52 C250 82 262 118 270 156 C278 196 284 236 282 276 C280 306 272 326 258 338 C246 328 236 312 228 292 C214 300 198 302 182 296 C176 306 168 314 158 318 C156 306 158 294 164 284 C144 278 126 264 112 246 C96 226 84 202 78 176 C70 144 68 112 72 84 C76 56 88 34 108 22 C128 10 156 6 182 8 C198 10 212 14 222 18 Z" fill="rgba(20, 20, 40, 0.1)"/>
+                <circle cx="126" cy="72" r="8" fill="rgba(91, 108, 255, 0.35)"/>
+            </svg>
+        </div>
+        <div class="crow crow-right" aria-hidden="true">
+            <svg viewBox="0 0 300 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M222 18 C244 16 268 20 290 28 C268 34 250 42 236 52 C250 82 262 118 270 156 C278 196 284 236 282 276 C280 306 272 326 258 338 C246 328 236 312 228 292 C214 300 198 302 182 296 C176 306 168 314 158 318 C156 306 158 294 164 284 C144 278 126 264 112 246 C96 226 84 202 78 176 C70 144 68 112 72 84 C76 56 88 34 108 22 C128 10 156 6 182 8 C198 10 212 14 222 18 Z" fill="rgba(20, 20, 40, 0.08)"/>
+                <circle cx="126" cy="72" r="8" fill="rgba(91, 108, 255, 0.25)"/>
+            </svg>
+        </div>
+
+        <span class="deco deco-tri-md"     style="top:10%; right:6%;" aria-hidden="true"></span>
+        <span class="deco deco-ring-sm"    style="top:20%; left:48%;" aria-hidden="true"></span>
+        <span class="deco deco-plus-md"    style="bottom:18%; left:6%;" aria-hidden="true"></span>
+        <span class="deco deco-dot-sm"     style="top:64%; right:10%;" aria-hidden="true"></span>
+        <span class="deco deco-square-sm"  style="bottom:12%; left:44%;" aria-hidden="true"></span>
+        <span class="deco deco-arc-md"     style="top:42%; left:3%;" aria-hidden="true"></span>
+
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-6">
+                    <span class="section-kicker">Почему мы</span>
+                    <h2 class="section-heading">Комплексный подход, приносящий прибыль</h2>
+                    <p class="section-subhead text-start">Проводим полный анализ бизнеса, подбираем и настраиваем ПО. Дорабатываем типовые конфигурации, разрабатываем интеграции, отчёты и печатные формы.</p>
+                    <ul class="check-list mt-4">
+                        <li><i class="fa-solid fa-check"></i> Анализ бизнеса и подбор ПО</li>
+                        <li><i class="fa-solid fa-check"></i> Доработка типовых конфигураций</li>
+                        <li><i class="fa-solid fa-check"></i> Интеграции, отчёты и печатные формы</li>
+                        <li><i class="fa-solid fa-check"></i> Обучение пользователей и поддержка</li>
+                    </ul>
+                    <a href="#services" class="btn btn-primary rounded-pill px-4 mt-4">Подробнее об услугах</a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="split-visual">
+                        <div class="why-cards">
+                            <div class="why-card">
+                                <h4>Анализ и стратегия</h4>
+                                <p>Изучаем процессы и подбираем решение под задачи бизнеса.</p>
+                            </div>
+                            <div class="why-card">
+                                <h4>Разработка и доработка</h4>
+                                <p>Интеграции, отчёты и печатные формы под ваши требования.</p>
+                            </div>
+                            <div class="why-card">
+                                <h4>Обучение и поддержка</h4>
+                                <p>Помогаем команде освоить систему и остаёмся на связи.</p>
+                            </div>
+                            <div class="why-card">
+                                <h4>Переход без потерь</h4>
+                                <p>Переносим данные и настраиваем работу с нуля или с другой версии.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-wave-bottom" aria-hidden="true">
+            <svg viewBox="0 0 1440 160" preserveAspectRatio="none">
+                <path d="M0,80 C320,140 640,20 960,80 C1180,120 1340,90 1440,60 L1440,160 L0,160 Z" fill="#ffffff"/>
+            </svg>
+        </div>
+    </section>
+
+    <section id="services" class="feature-section">
+        <span class="deco deco-tri-lg"     style="top:8%; right:4%;" aria-hidden="true"></span>
+        <span class="deco deco-tri-sm"     style="bottom:16%; left:6%;" aria-hidden="true"></span>
+        <span class="deco deco-ring-md"    style="top:34%; left:5%;" aria-hidden="true"></span>
+        <span class="deco deco-ring-xs"    style="top:12%; left:28%;" aria-hidden="true"></span>
+        <span class="deco deco-plus-sm"    style="top:18%; right:24%;" aria-hidden="true"></span>
+        <span class="deco deco-plus-xs"    style="bottom:24%; right:8%;" aria-hidden="true"></span>
+        <span class="deco deco-dot-lg"     style="bottom:10%; right:22%;" aria-hidden="true"></span>
+        <span class="deco deco-dot-xs"     style="top:58%; left:12%;" aria-hidden="true"></span>
+        <span class="deco deco-diamond-sm" style="top:76%; left:88%;" aria-hidden="true"></span>
+        <span class="deco deco-dash-ring"  style="top:66%; left:36%;" aria-hidden="true"></span>
+
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="section-kicker">Услуги</span>
+                <h2 class="section-heading">Полный спектр работ с 1С</h2>
+                <p class="section-subhead">От внедрения и аудита до интеграций, разработки и перехода на новую версию.</p>
+            </div>
+
+            <div class="row g-4 mb-4">
+                <div class="col-md-6">
+                    <a href="uslugi/ServiceProgrammer.html" class="service-link">
+                        <div class="service-card h-100">
+                            <div class="service-body">
+                                <h3>Программист 1С</h3>
+                                <p>Выделенный специалист для решения оперативных задач: консультации, настройка, доработка отчётов и печатных форм. Стоимость от 3000 ₽/час.</p>
+                                <span class="service-more">Подробнее <i class="fa-solid fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-6">
+                    <a href="uslugi/ServiceSupport.html" class="service-link">
+                        <div class="service-card h-100">
+                            <div class="service-body">
+                                <h3>Сопровождение 1С</h3>
+                                <p>Регулярная поддержка, обновления, консультации пользователей, контроль корректности работы базы и своевременное устранение ошибок.</p>
+                                <span class="service-more">Подробнее <i class="fa-solid fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-6">
+                    <a href="uslugi/ServiceDev.html" class="service-link">
+                        <div class="service-card h-100">
+                            <div class="service-body">
+                                <h3>Доработка 1С</h3>
+                                <p>Индивидуальная разработка: доработка типовых конфигураций, создание отчётов, обработок и печатных форм под конкретные бизнес-процессы.</p>
+                                <span class="service-more">Подробнее <i class="fa-solid fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-6">
+                    <a href="uslugi/ServiceIntegration.html" class="service-link">
+                        <div class="service-card h-100">
+                            <div class="service-body">
+                                <h3>Интеграции 1С</h3>
+                                <p>Настройка обмена с сайтом, банками, маркетплейсами, ЕГАИС и другими внешними системами. Автоматизация обмена данными без участия человека.</p>
+                                <span class="service-more">Подробнее <i class="fa-solid fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-12">
+                    <a href="uslugi/ServiceMarking.html" class="service-link">
+                        <div class="service-card h-100">
+                            <div class="service-body">
+                                <h3>Маркировка и Честный знак</h3>
+                                <p>Поможем подключить и настроить работу с системой «Честный знак», маркировку товаров, интеграцию с 1С и торговым оборудованием.</p>
+                                <span class="service-more">Подробнее <i class="fa-solid fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="service-card h-100">
+                        <div class="service-body">
+                            <h3>Внедрение</h3>
+                            <p>Проконсультируем по типовым возможностям 1С, подберём ПО и проведём обучение.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="service-card h-100">
+                        <div class="service-body">
+                            <h3>Аудит настроек</h3>
+                            <p>Поможем разобраться, почему не работает 1С, и закроем периоды без расхождений.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="service-card h-100">
+                        <div class="service-body">
+                            <h3>Обновление</h3>
+                            <p>Обновим любой сложности в срок и сохраним доработки, ускорим работу программ.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="service-card h-100">
+                        <div class="service-body">
+                            <h3>Переход</h3>
+                            <p>Безболезненный переход между программами 1С и настройка КЭДО.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-wave-bottom" aria-hidden="true">
+            <svg viewBox="0 0 1440 160" preserveAspectRatio="none">
+                <path d="M0,80 C320,140 640,20 960,80 C1180,120 1340,90 1440,60 L1440,160 L0,160 Z" fill="#f4f2ff"/>
+            </svg>
+        </div>
+    </section>
+
+    <section id="prices" class="pricing-section">
+        <span class="deco deco-circle-prices" aria-hidden="true"></span>
+
+        <span class="deco deco-tri-lg"    style="top:12%; left:4%;" aria-hidden="true"></span>
+        <span class="deco deco-ring-md"   style="top:64%; left:8%;" aria-hidden="true"></span>
+        <span class="deco deco-plus-sm"   style="top:18%; right:12%;" aria-hidden="true"></span>
+        <span class="deco deco-dot-lg"    style="bottom:16%; right:6%;" aria-hidden="true"></span>
+        <span class="deco deco-arc-lg"    style="top:44%; right:-40px;" aria-hidden="true"></span>
+        <span class="deco deco-dash-ring" style="top:78%; left:46%;" aria-hidden="true"></span>
+
+        <div class="container">
+            <div class="calc-top-row">
+                <h2 class="calc-title">Рассчитайте стоимость <em>автоматизации</em></h2>
+                <span class="calc-note-top">Выберите нужные услуги — сумма обновится автоматически</span>
+            </div>
+
+            <div class="calc-layout">
+                <div class="calc-options">
+                    <h3 class="calc-group-title">Внедрение и сопровождение</h3>
+                    <div class="calc-list">
+                        <label class="calc-item" data-price="45000">
+                            <input type="checkbox" class="calc-checkbox" />
+                            <span class="calc-item-text">
+                                <span class="calc-item-title">Внедрение 1С</span>
+                                <span class="calc-item-desc">Подбор конфигурации, настройка, обучение команды</span>
+                            </span>
+                        </label>
+                        <label class="calc-item" data-price="25000">
+                            <input type="checkbox" class="calc-checkbox" />
+                            <span class="calc-item-text">
+                                <span class="calc-item-title">Сопровождение 1С</span>
+                                <span class="calc-item-desc">Обновления, консультации, устранение ошибок</span>
+                            </span>
+                        </label>
+                        <label class="calc-item" data-price="35000">
+                            <input type="checkbox" class="calc-checkbox" />
+                            <span class="calc-item-text">
+                                <span class="calc-item-title">Доработка 1С</span>
+                                <span class="calc-item-desc">Отчёты, обработки, печатные формы под задачи</span>
+                            </span>
+                        </label>
+                    </div>
+
+                    <h3 class="calc-group-title mt">Интеграции и маркировка</h3>
+                    <div class="calc-list">
+                        <label class="calc-item" data-price="40000">
+                            <input type="checkbox" class="calc-checkbox" />
+                            <span class="calc-item-text">
+                                <span class="calc-item-title">Интеграции 1С</span>
+                                <span class="calc-item-desc">Сайт, банки, маркетплейсы, ЕГАИС</span>
+                            </span>
+                        </label>
+                        <label class="calc-item" data-price="30000">
+                            <input type="checkbox" class="calc-checkbox" />
+                            <span class="calc-item-text">
+                                <span class="calc-item-title">Маркировка и Честный знак</span>
+                                <span class="calc-item-desc">Подключение, настройка, интеграция с оборудованием</span>
+                            </span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="calc-summary-wrap">
+                    <div class="calc-summary-card">
+                        <div class="calc-summary-label"><i class="fa-solid fa-calculator"></i> Предварительная стоимость</div>
+                        <div class="calc-total">0 ₽</div>
+                        <ul class="calc-breakdown"></ul>
+                        <p class="calc-summary-note">Итоговая стоимость зависит от объёма работ и особенностей вашей базы 1С.</p>
+                        <a href="#contacts" class="calc-cta-btn">Получить точный расчёт <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#contacts" class="calc-help-link">Нужна помощь с выбором?</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-wave-bottom" aria-hidden="true">
+            <svg viewBox="0 0 1440 160" preserveAspectRatio="none">
+                <path d="M0,80 C320,140 640,20 960,80 C1180,120 1340,90 1440,60 L1440,160 L0,160 Z" fill="#0b0f1a"/>
+            </svg>
+        </div>
+    </section>
+
+    <section id="blog" class="blog-section">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <span class="section-kicker">Блог</span>
+                <h2 class="section-heading">Идеи и материалы для вашего бизнеса</h2>
+                <p class="section-subhead">Регулярно делимся материалами о 1С, автоматизации и продуктивности.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <a href="#" class="blog-link">
+                        <div class="blog-card h-100">
+                            <div class="blog-thumb">
+                                <span class="blog-tag">Маркировка</span>
+                            </div>
+                            <div class="blog-body">
+                                <h3>ТС ПИоТ: Ошибка 514 — «Не удалось получить ответ от ГИС МТ или ЛМ ЧЗ»</h3>
+                                <p>Ошибка 514 возникает, когда ЕСМ не получает ответ от сервисов проверки маркированного товара.</p>
+                                <span class="blog-more">Читать статью <i class="fa-solid fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-4">
+                    <a href="#" class="blog-link">
+                        <div class="blog-card h-100">
+                            <div class="blog-thumb alt">
+                                <span class="blog-tag">1С: Мифы</span>
+                            </div>
+                            <div class="blog-body">
+                                <h3>Статья · 4 мин чтения «Деревянный» интерфейс 1С — правда или миф?</h3>
+                                <p>Разбираем популярный миф о «деревянном» интерфейсе 1С и что за ним на самом деле стоит.</p>
+                                <span class="blog-more">Читать статью <i class="fa-solid fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-4">
+                    <a href="#" class="blog-link">
+                        <div class="blog-card h-100">
+                            <div class="blog-thumb third">
+                                <span class="blog-tag">Интеграции</span>
+                            </div>
+                            <div class="blog-body">
+                                <h3>ТС ПИоТ: Ошибка «Сервер недоступен»</h3>
+                                <p>Ошибка означает, что программному компоненту не удалось получить ответ от удалённого сервера за отведённое время.</p>
+                                <span class="blog-more">Читать статью <i class="fa-solid fa-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-wave-bottom" aria-hidden="true">
+            <svg viewBox="0 0 1440 160" preserveAspectRatio="none">
+                <path d="M0,80 C320,140 640,20 960,80 C1180,120 1340,90 1440,60 L1440,160 L0,160 Z" fill="#0d1220"/>
+            </svg>
+        </div>
+    </section>
+
+    <section id="contacts" class="contacts-section">
+        <div class="container">
+            <div class="contacts-grid">
+                <div class="contacts-info">
+                    <span class="section-kicker">Свяжитесь с нами</span>
+                    <h2 class="contacts-info-title">Обсудим <em>проект?</em></h2>
+                    <p class="contacts-info-desc">Расскажите, что хотите сделать. Ответим в течение дня, уточним детали и оценим стоимость и сроки.</p>
+
+                    <div class="contacts-quick-links">
+                        <a href="tel:+73833902928" class="contacts-pill-btn">
+                            <i class="fa-solid fa-phone"></i> Позвонить +7 (383) 390-29-28
+                        </a>
+                        <a href="https://t.me/" class="contacts-pill-btn" target="_blank" rel="noopener">
+                            <i class="fa-brands fa-telegram"></i> Написать в Telegram / Email
+                        </a>
+                    </div>
+
+                    <a href="mailto:contact@corvonero.ru" class="contacts-mail-row">
+                        <i class="fa-solid fa-envelope"></i> contact@corvonero.ru
+                    </a>
+                    <div class="contacts-address-mini">г. Новосибирск, ул. Советская, 64/1, офис 804</div>
+                </div>
+
+                <div class="contact-form-card">
+                    <div class="contact-tabs">
+                        <button class="contact-tab active" type="button" data-tab="tab-project">Обсудить проект</button>
+                        <button class="contact-tab" type="button" data-tab="tab-free">Бесплатный разбор</button>
+                    </div>
+
+                    <form class="contact-form" id="tab-project">
+                        <div class="mb-3">
+                            <label class="form-label" for="projectType">Что нужно сделать?</label>
+                            <select class="form-select" id="projectType">
+                                <option>Пока не определился</option>
+                                <option>Внедрение 1С</option>
+                                <option>Сопровождение 1С</option>
+                                <option>Доработка 1С</option>
+                                <option>Интеграции 1С</option>
+                                <option>Маркировка и Честный знак</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label" for="name">Имя</label>
+                            <input type="text" class="form-control" id="name" placeholder="Как к вам обращаться" />
+                        </div>
+
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label" for="phone">Телефон</label>
+                                <input type="tel" class="form-control" id="phone" placeholder="+7 999 123-45-67" />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="email">Электронная почта</label>
+                                <input type="email" class="form-control" id="email" placeholder="name@company.com" />
+                            </div>
+                        </div>
+
+                        <label class="contact-check-row">
+                            <input type="checkbox" />
+                            <span>Я согласен на обработку персональных данных и принимаю <a href="#">политику конфиденциальности</a>.</span>
+                        </label>
+
+                        <button type="submit" class="contact-submit-btn">Отправить заявку</button>
+                    </form>
+
+                    <form class="contact-form tab-panel-hidden" id="tab-free">
+                        <div class="mb-3">
+                            <label class="form-label" for="freeName">Имя</label>
+                            <input type="text" class="form-control" id="freeName" placeholder="Как к вам обращаться" />
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="freePhone">Телефон</label>
+                            <input type="tel" class="form-control" id="freePhone" placeholder="+7 999 123-45-67" />
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="freeTask">Кратко о задаче</label>
+                            <textarea class="form-control" id="freeTask" rows="3" placeholder="Что нужно сделать?"></textarea>
+                        </div>
+                        <button type="submit" class="contact-submit-btn">Записаться на разбор</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-wave-bottom" aria-hidden="true">
+            <svg viewBox="0 0 1440 160" preserveAspectRatio="none">
+                <defs>
+                    <linearGradient id="footerWaveGrad" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%" stop-color="#0b1026"/>
+                        <stop offset="55%" stop-color="#1e1b4b"/>
+                        <stop offset="100%" stop-color="#0e7490"/>
+                    </linearGradient>
+                </defs>
+                <path d="M0,80 C320,140 640,20 960,80 C1180,120 1340,90 1440,60 L1440,160 L0,160 Z" fill="url(#footerWaveGrad)"/>
+            </svg>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row gy-4 align-items-start">
+                <div class="col-lg-4">
+                    <a href="/" class="d-inline-flex align-items-center gap-2 text-decoration-none mb-3">
+                        <img src="../img/logo.png" alt="Корво Неро" class="logo-img" />
+                        <span class="logo-text">КОРВО НЕРО</span>
+                    </a>
+                    <p class="text-white-50 mb-0">Центр автоматизации 1С: внедрение, сопровождение, разработка и интеграции для бизнеса.</p>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h5 class="mb-3">Услуги</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                        <li><a href="uslugi/ServiceProgrammer.html" class="text-white-50 text-decoration-none">Программист 1С</a></li>
+                        <li><a href="uslugi/ServiceSupport.html" class="text-white-50 text-decoration-none">Сопровождение</a></li>
+                        <li><a href="uslugi/ServiceDev.html" class="text-white-50 text-decoration-none">Доработка</a></li>
+                        <li><a href="uslugi/ServiceIntegration.html" class="text-white-50 text-decoration-none">Интеграции</a></li>
+                        <li><a href="uslugi/ServiceMarking.html" class="text-white-50 text-decoration-none">Маркировка</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h5 class="mb-3">Разделы</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                        <li><a href="#about-activities" class="text-white-50 text-decoration-none">О центре</a></li>
+                        <li><a href="#why" class="text-white-50 text-decoration-none">Почему мы</a></li>
+                        <li><a href="#prices" class="text-white-50 text-decoration-none">Цены</a></li>
+                        <li><a href="#blog" class="text-white-50 text-decoration-none">Блог</a></li>
+                        <li><a href="#contacts" class="text-white-50 text-decoration-none">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="mb-3">Контакты</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                        <li><a href="tel:+73833902928" class="text-white-50 text-decoration-none">+7 (383) 390-29-28</a></li>
+                        <li><a href="mailto:contact@corvonero.ru" class="text-white-50 text-decoration-none">contact@corvonero.ru</a></li>
+                        <li class="text-white-50">г. Новосибирск, ул. Советская, 64/1, офис 804</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../Js/Script.js"></script>
+</body>
+</html>
